@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Салам тиркемеси', // "Приветственное приложение"
       theme: ThemeData(
-        primarySwatch: Colors.teal, // Используем Teal для акцентов
+        primarySwatch: Colors.teal, 
       ),
       // Наш экран приветствия будет домашней страницей
       home: const WelcomeScreen(),
